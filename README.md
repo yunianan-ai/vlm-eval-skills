@@ -6,22 +6,20 @@
 
 [![Offline tests](https://github.com/yunianan-ai/vlm-eval-skills/actions/workflows/tests.yml/badge.svg)](https://github.com/yunianan-ai/vlm-eval-skills/actions/workflows/tests.yml) · Python 3.9+ · [MIT](LICENSE)
 
-[视觉证据报告](skills/vlm-claim-evidence-mapper/examples/report.md)　/　[交换审计](skills/judge-bias-auditor/examples/pairwise/audit_report.md)　/　[重复评分](skills/judge-bias-auditor/examples/pointwise/audit_report.md)
+[真实案例与复现](docs/field/README.md)　/　[视觉核查](docs/field/report.md)　/　[裁判报告](docs/field/vicuna-13b-v1.3.md)　/　[重复评分示例](skills/judge-bias-auditor/examples/pointwise/audit_report.md)
 
 </div>
 
-**Which claims can you verify in an image? Does a judge change its mind when answers swap places?**
+![NASA portrait and MT-Bench audit · 36 stable, 12 reversals, 2 tie changes](docs/field/cover.png)
 
-视觉 Agent 拆解回答并核对原图，Python 脚本校验标注、绘制证据框。已有裁判日志可直接在本地分析。合成示例可离线运行，生成图片和绘制标注需安装 Pillow。
+**一句话说对了，图片就能证明吗？** NASA 档案确认照片中的人指挥过 STS-93，但胸章无法证明职务。视觉 Agent 逐条核对原图，脚本校验标注、绘制证据框。
+
+**交换回答顺序，裁判还会选同一条吗？** 在 MT-Bench 历史 GPT-4 单轮 pair-v2 的 Vicuna 与 GPT-3.5 Turbo 对局中，50 题有 12 题胜负翻转，另有 2 题涉及平局。首图展示三组探索性对比中翻转最多的一组。[查看全部对局、数据来源与图片署名](docs/field/README.md)。
 
 | Skill | 输入 | 可复核的输出 |
 |---|---|---|
 | [vlm-claim-evidence-mapper](skills/vlm-claim-evidence-mapper/SKILL.md) | 原图、VLM 回答、可选原问题 | 逐条证据、修订建议、可选盲图对照与标注图 |
 | [judge-bias-auditor](skills/judge-bias-auditor/SKILL.md) | Pairwise 或 Pointwise 的 JSONL / CSV 日志 | 一致性、位置与长度偏差、告警和论文表格 |
-
-![合成示例。绿框为蓝色圆形，黄框为推断球体所用的高光，红框为反驳星形断言的方形区域](skills/vlm-claim-evidence-mapper/examples/overlay.png)
-
-图中右侧是紫色方块。示例回答声称存在星星，盲答也提到了星星。红框标出核查区域。**所有示例均为 synthetic demos，盲答为固定 mock，不代表任何模型实测表现。**
 
 ## 安装 / Install
 

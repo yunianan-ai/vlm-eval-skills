@@ -9,6 +9,8 @@ description: Audit VLM answers against images, map atomic claims to visual evide
 
 ## 1. 先完成原图核查
 
+区分图像证据和外部事实。人物履历、拍摄地等即使能由档案确认，也不能据此判定为直接可见。注明哪些字确实可辨，避免用背景知识补齐小字。记录被省略的修辞、重复和不确定性表述，解释分母选择。导出的报告含原答和可选问题，分享前先脱敏。
+
 在映射顶层记录 image 文件名。可用时将原图文件字节的 SHA-256 十六进制摘要写入 image_sha256，避免画框时误用另一张图。换图后重新核对全部标注。
 
 收集原图和原回答，无法看图时说明限制并索取可读原图。参照 [映射](examples/mapping.json) 在 <W>/mapping.json 写入 answer、非空 claims。做对照还需逐字保存 question，并以 original_conditions 记录原模型版本、系统提示条件、采样配置、图像尺寸及未知项。含敏感数据的文件留在本地。

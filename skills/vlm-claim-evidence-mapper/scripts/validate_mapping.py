@@ -192,7 +192,12 @@ def markdown(data: dict, stats: dict, blind: Optional[dict] = None,
                           f"Suspected unsupported repeats: {result['suspected_prior_claims']}", ""])
             for item in review["alignments"]:
                 lines.append(f"- #{item['claim_id']} {item['relation']} — {cell(item['rationale'])}")
-    lines.extend(["", "| # | Claim | Level | Region | Box | Rationale | Action | Revision |",
+    lines.extend(["", "## Source response", ""])
+    if data.get("question"):
+        lines.extend(["Question: " + cell(data["question"]), ""])
+    lines.extend(["Answer: " + cell(data["answer"]), "",
+                  "Unsupported means the image does not establish the claim. Check external facts separately.",
+                  "", "| # | Claim | Level | Region | Box | Rationale | Action | Revision |",
                   "|---|---|---|---|---|---|---|---|"])
     for i, c in enumerate(data["claims"], 1):
         r = c["evidence_region"]

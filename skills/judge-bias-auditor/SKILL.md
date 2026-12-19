@@ -9,6 +9,8 @@ description: Audit LLM/VLM-as-a-Judge logs for position bias, length association
 
 ## 输入与调用
 
+遇到 LMSYS MT-Bench 的 gpt-4_pair.jsonl，先按用户指定的 model_1 和 model_2 顺序选择单轮 GPT-4 pair-v2 子集。运行 `python "<S>/scripts/import_mtbench.py" "<W>/gpt-4_pair.jsonl" "<W>/converted.jsonl" --models vicuna-13b-v1.3 gpt-3.5-turbo`，再按下文 pairwise 审计。转换器核对两轮回答互换并将模型身份映射为当轮展示位置。分别报告胜负翻转和平局变化，不将筛选的对局外推至全部数据。其他模板需要独立适配。
+
 使用 UTF-8 JSONL 或带表头 CSV。确认同一裁判版本、提示、量表和任务范围。id 是独立样本单位，避免用新的 ID 将同一对象重复计为独立样本。
 
 - [Pairwise](examples/pairwise_biased.jsonl) 使用 id、a、b、winner（A/B/tie）、swap（true/false 或 1/0）。A 是当前展示首位。每个 id 最多各一条原始和交换行，必须原样互换文本。多轮交换须预先选定一轮或分轮独立报告。

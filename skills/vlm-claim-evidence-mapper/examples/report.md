@@ -33,6 +33,14 @@ Suspected unsupported repeats: [4]
 - #3 not_mentioned — It gives no interpretation as a ball.
 - #4 entailed — It explicitly asserts that a star exists.
 
+## Source response
+
+Question: Describe the scene.
+
+Answer: A circle is visible. It is blue. It may represent a ball. There is a star.
+
+Unsupported means the image does not establish the claim. Check external facts separately.
+
 | # | Claim | Level | Region | Box | Rationale | Action | Revision |
 |---|---|---|---|---|---|---|---|
 | 1 | There is a circle. | direct_visible | Left shape | [0.1, 0.3, 0.35, 0.8] | The outline is circular. |  |  |

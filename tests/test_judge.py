@@ -11,6 +11,22 @@ import audit_judge as judge
 
 
 class StatisticsTests(unittest.TestCase):
+    def test_mtbench_identity_to_position(self):
+        from import_mtbench import convert
+
+        def prompt(a, b):
+            return "\n".join(f"[The Start of Assistant {s}'s Answer]\n{t}\n[The End of Assistant {s}'s Answer]"
+                             for s, t in zip("AB", (a, b)))
+        row = dict(turn=1, judge=["gpt-4", "pair-v2"], question_id=81,
+                   g1_user_prompt=prompt("X", "Y"), g2_user_prompt=prompt("Y", "X"),
+                   g1_winner="model_1", g2_winner="model_1")
+        self.assertEqual([v["winner"] for v in convert(row)], ["A", "B"])
+        row["g2_winner"] = "model_2"
+        self.assertEqual([v["winner"] for v in convert(row)], ["A", "A"])
+        row["g2_user_prompt"] = prompt("Y", "Z")
+        with self.assertRaises(ValueError):
+            list(convert(row))
+
     def test_duplicate_score(self):
         with tempfile.TemporaryDirectory() as folder:
             p = Path(folder) / "run.jsonl"
