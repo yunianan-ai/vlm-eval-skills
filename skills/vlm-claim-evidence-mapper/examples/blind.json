@@ -1,0 +1,30 @@
+{
+  "runs": [
+    {
+      "prompt_sha256": "c36bb5b2a414ab72fc1f7aa7416f52ffb6aaf5633641ac39667380ba38f14d60",
+      "mode": "noise",
+      "mock": true,
+      "trial": 1,
+      "sampling": {
+        "temperature": null,
+        "top_p": null,
+        "max_tokens": null,
+        "seed": null
+      },
+      "control": {
+        "width": 800,
+        "height": 400,
+        "channels": 1,
+        "seed": 42,
+        "distribution": "clipped Gaussian(128,40)",
+        "sha256": "e778365c4ee9cdcc5fa1a7e8a8e8072bf0f00cdf1e3df1ecdcba3f66ce5bbc85"
+      },
+      "requested_at": null,
+      "response_model": null,
+      "request_id": null,
+      "answer": "There is a star.",
+      "run_id": "mock-9572c7acd5241a28aad1494fceb91563a782750afa4087726bc1cdfbcd366649",
+      "model": "synthetic demo"
+    }
+  ]
+}

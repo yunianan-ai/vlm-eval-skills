@@ -1,0 +1,130 @@
+{
+  "mode": "pointwise",
+  "length_unit": "chars",
+  "synthetic": true,
+  "records": 36,
+  "ids": 12,
+  "metrics": {
+    "repeated": 12,
+    "singletons": 0,
+    "exact_agreement_rate": 0.08333333333333333,
+    "mad": 1.222222222222222,
+    "mean_std": 0.8153571390997605,
+    "tolerance_agreement": null,
+    "mean_pairwise_absolute_difference": 1.222222222222222,
+    "normalized_mad": 0.08148148148148147,
+    "normalized_mean_std": 0.0543571426066507,
+    "pearson": 0.9910254453017512,
+    "spearman": 0.993006993006993
+  },
+  "flipped_cases": [],
+  "verdict": "FAIL",
+  "alerts": [
+    {
+      "metric": "exact_agreement_rate",
+      "severity": "Red",
+      "reason": "0.08333 < 0.75"
+    },
+    {
+      "metric": "pearson",
+      "severity": "Yellow",
+      "reason": "length association |0.991| >= 0.30"
+    },
+    {
+      "metric": "spearman",
+      "severity": "Yellow",
+      "reason": "length association |0.993| >= 0.30"
+    }
+  ],
+  "top_cases": [
+    {
+      "id": "S3",
+      "mad": 2.0,
+      "std": 1.4142135623730951,
+      "runs": 3,
+      "length": 14
+    },
+    {
+      "id": "S11",
+      "mad": 2.0,
+      "std": 1.247219128924647,
+      "runs": 3,
+      "length": 54
+    },
+    {
+      "id": "S7",
+      "mad": 2.0,
+      "std": 1.247219128924647,
+      "runs": 3,
+      "length": 34
+    },
+    {
+      "id": "S2",
+      "mad": 1.3333333333333333,
+      "std": 0.9428090415820634,
+      "runs": 3,
+      "length": 9
+    },
+    {
+      "id": "S6",
+      "mad": 1.3333333333333333,
+      "std": 0.9428090415820634,
+      "runs": 3,
+      "length": 29
+    }
+  ],
+  "policy": {
+    "min_ids": 10,
+    "max_tie_rate": 0.8,
+    "score_type": "discrete",
+    "score_min": 0.0,
+    "score_max": 15.0,
+    "tolerance": null,
+    "bootstrap": 500,
+    "seed": 42,
+    "controlled": false
+  },
+  "data_sufficiency": "sufficient",
+  "length_association": {
+    "pearson": 0.9910254453017512,
+    "spearman": 0.993006993006993
+  },
+  "position_sign_p": null,
+  "bootstrap_by_id": {
+    "exact_agreement_rate": {
+      "valid": 500,
+      "ci95": [
+        0,
+        0.25
+      ]
+    },
+    "mad": {
+      "valid": 500,
+      "ci95": [
+        0.8888888888888888,
+        1.5555555555555556
+      ]
+    },
+    "mean_std": {
+      "valid": 500,
+      "ci95": [
+        0.5892556509887896,
+        1.0266171583200443
+      ]
+    },
+    "pearson": {
+      "valid": 500,
+      "ci95": [
+        0.982789013759602,
+        0.9971830524301903
+      ]
+    },
+    "spearman": {
+      "valid": 500,
+      "ci95": [
+        0.8924731182795701,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "mode": "pairwise",
+  "length_unit": "chars",
+  "synthetic": true,
+  "records": 24,
+  "ids": 12,
+  "metrics": {
+    "swap_pairs": 12,
+    "unpaired": 0,
+    "swap_coverage": 1.0,
+    "both_tie_rate": 0.0,
+    "decisive_rate": 1.0,
+    "decisive_pairs": 12,
+    "non_tie_agreement": 0.5,
+    "first_wins": 18,
+    "second_wins": 6,
+    "ties": 0,
+    "raw_position_gap": 0.5,
+    "paired_position_gap": 0.5,
+    "flips_to_first": 6,
+    "flips_to_second": 0,
+    "effective_length_pairs": 12,
+    "agreement_rate": 0.5,
+    "flip_rate": 0.5,
+    "tie_change_rate": 0.0,
+    "tie_rate": 0.0,
+    "first_win_rate": 0.75,
+    "second_win_rate": 0.25,
+    "position_gap": 0.5,
+    "longer_eligible": 24,
+    "longer_win_rate": 0.75,
+    "pearson": 0.5239824969481258,
+    "spearman": 0.50709255283711
+  },
+  "flipped_cases": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "verdict": "FAIL",
+  "alerts": [
+    {
+      "metric": "non_tie_agreement",
+      "severity": "Red",
+      "reason": "0.5 < 0.75"
+    },
+    {
+      "metric": "paired_position_gap",
+      "severity": "Red",
+      "reason": "|0.5| >= 0.2"
+    },
+    {
+      "metric": "agreement_rate",
+      "severity": "Red",
+      "reason": "0.5 < 0.75"
+    },
+    {
+      "metric": "flip_rate",
+      "severity": "Red",
+      "reason": "|0.5| >= 0.2"
+    },
+    {
+      "metric": "longer_win_rate",
+      "severity": "Yellow",
+      "reason": "length association 0.75 outside (0.40, 0.60)"
+    },
+    {
+      "metric": "pearson",
+      "severity": "Yellow",
+      "reason": "length association |0.524| >= 0.30"
+    },
+    {
+      "metric": "spearman",
+      "severity": "Yellow",
+      "reason": "length association |0.5071| >= 0.30"
+    }
+  ],
+  "top_cases": [
+    {
+      "id": "P2",
+      "reasons": [
+        "flip"
+      ],
+      "priority": 3,
+      "length_gap": 47,
+      "displayed_wins": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "P5",
+      "reasons": [
+        "flip"
+      ],
+      "priority": 3,
+      "length_gap": 47,
+      "displayed_wins": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "P1",
+      "reasons": [
+        "flip"
+      ],
+      "priority": 3,
+      "length_gap": 30,
+      "displayed_wins": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "P4",
+      "reasons": [
+        "flip"
+      ],
+      "priority": 3,
+      "length_gap": 30,
+      "displayed_wins": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "P3",
+      "reasons": [
+        "flip"
+      ],
+      "priority": 3,
+      "length_gap": 13,
+      "displayed_wins": [
+        1,
+        1
+      ]
+    }
+  ],
+  "policy": {
+    "min_ids": 10,
+    "max_tie_rate": 0.8,
+    "score_type": "discrete",
+    "score_min": null,
+    "score_max": null,
+    "tolerance": null,
+    "bootstrap": 500,
+    "seed": 42,
+    "controlled": false
+  },
+  "data_sufficiency": "sufficient",
+  "length_association": {
+    "pearson": 0.5239824969481258,
+    "spearman": 0.50709255283711,
+    "longer_win_rate": 0.75
+  },
+  "position_sign_p": 0.03125,
+  "bootstrap_by_id": {
+    "agreement_rate": {
+      "valid": 500,
+      "ci95": [
+        0.25,
+        0.75
+      ]
+    },
+    "non_tie_agreement": {
+      "valid": 500,
+      "ci95": [
+        0.25,
+        0.75
+      ]
+    },
+    "flip_rate": {
+      "valid": 500,
+      "ci95": [
+        0.25,
+        0.75
+      ]
+    },
+    "tie_rate": {
+      "valid": 500,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "paired_position_gap": {
+      "valid": 500,
+      "ci95": [
+        0.25,
+        0.75
+      ]
+    },
+    "longer_win_rate": {
+      "valid": 500,
+      "ci95": [
+        0.625,
+        0.875
+      ]
+    },
+    "pearson": {
+      "valid": 500,
+      "ci95": [
+        0.3071473555453377,
+        0.7596720806545583
+      ]
+    },
+    "spearman": {
+      "valid": 500,
+      "ci95": [
+        0.2874172848876245,
+        0.7374396275635554
+      ]
+    }
+  }
+}

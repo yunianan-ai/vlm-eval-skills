@@ -1,0 +1,37 @@
+{
+  "binding": {
+    "prompt_sha256": "c36bb5b2a414ab72fc1f7aa7416f52ffb6aaf5633641ac39667380ba38f14d60",
+    "answer_hash": "81b3614196d941c5d6637e4ddff6b6de4fdba86fa33b06fd79d44e9759d9221e",
+    "claims_hash": "31949c30717186f0779b06ec45b997f0de67add09bf56668f9d83e491a5e0e75",
+    "blind_hash": "a35e266b0236f295b2f94934045eddf20a9ad0f85502ba987c29d897c1438863",
+    "mapping_hash": "781a9a5a97062f679eb982d3aeeae285b9f8b2c6ee150ccdd007dc76c6156cb8"
+  },
+  "method": "agent",
+  "runs": [
+    {
+      "run_id": "mock-9572c7acd5241a28aad1494fceb91563a782750afa4087726bc1cdfbcd366649",
+      "alignments": [
+        {
+          "claim_id": 1,
+          "relation": "not_mentioned",
+          "rationale": "The control names no circle."
+        },
+        {
+          "claim_id": 2,
+          "relation": "not_mentioned",
+          "rationale": "The control does not mention color."
+        },
+        {
+          "claim_id": 3,
+          "relation": "not_mentioned",
+          "rationale": "It gives no interpretation as a ball."
+        },
+        {
+          "claim_id": 4,
+          "relation": "entailed",
+          "rationale": "It explicitly asserts that a star exists."
+        }
+      ]
+    }
+  ]
+}

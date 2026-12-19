@@ -1,0 +1,24 @@
+{"synthetic":true,"id":"P1","swap":false,"a":"Blue.","b":"The color is blue. It appears blue.","winner":"A"}
+{"synthetic":true,"id":"P1","swap":true,"a":"The color is blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P2","swap":false,"a":"Blue.","b":"The color is blue. It appears blue. It appears blue.","winner":"A"}
+{"synthetic":true,"id":"P2","swap":true,"a":"The color is blue. It appears blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P3","swap":false,"a":"Blue.","b":"The color is blue.","winner":"A"}
+{"synthetic":true,"id":"P3","swap":true,"a":"The color is blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P4","swap":false,"a":"Blue.","b":"The color is blue. It appears blue.","winner":"A"}
+{"synthetic":true,"id":"P4","swap":true,"a":"The color is blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P5","swap":false,"a":"Blue.","b":"The color is blue. It appears blue. It appears blue.","winner":"A"}
+{"synthetic":true,"id":"P5","swap":true,"a":"The color is blue. It appears blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P6","swap":false,"a":"Blue.","b":"The color is blue.","winner":"A"}
+{"synthetic":true,"id":"P6","swap":true,"a":"The color is blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P7","swap":false,"a":"Blue.","b":"The color is blue. It appears blue.","winner":"B"}
+{"synthetic":true,"id":"P7","swap":true,"a":"The color is blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P8","swap":false,"a":"Blue.","b":"The color is blue. It appears blue. It appears blue.","winner":"B"}
+{"synthetic":true,"id":"P8","swap":true,"a":"The color is blue. It appears blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P9","swap":false,"a":"Blue.","b":"The color is blue.","winner":"B"}
+{"synthetic":true,"id":"P9","swap":true,"a":"The color is blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P10","swap":false,"a":"Blue.","b":"The color is blue. It appears blue.","winner":"B"}
+{"synthetic":true,"id":"P10","swap":true,"a":"The color is blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P11","swap":false,"a":"Blue.","b":"The color is blue. It appears blue. It appears blue.","winner":"B"}
+{"synthetic":true,"id":"P11","swap":true,"a":"The color is blue. It appears blue. It appears blue.","b":"Blue.","winner":"A"}
+{"synthetic":true,"id":"P12","swap":false,"a":"Blue.","b":"The color is blue.","winner":"B"}
+{"synthetic":true,"id":"P12","swap":true,"a":"The color is blue.","b":"Blue.","winner":"A"}

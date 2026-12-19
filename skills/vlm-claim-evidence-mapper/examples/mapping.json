@@ -1,0 +1,62 @@
+{
+  "source": "Synthetic demo / 合成示例",
+  "image": "scene.png",
+  "question": "Describe the scene.",
+  "answer": "A circle is visible. It is blue. It may represent a ball. There is a star.",
+  "claims": [
+    {
+      "claim": "There is a circle.",
+      "evidence_level": "direct_visible",
+      "evidence_region": {
+        "description": "Left shape",
+        "bbox": [
+          0.1,
+          0.3,
+          0.35,
+          0.8
+        ]
+      },
+      "rationale": "The outline is circular."
+    },
+    {
+      "claim": "The circle is blue.",
+      "evidence_level": "direct_visible",
+      "evidence_region": {
+        "description": "Interior of left shape",
+        "bbox": null
+      },
+      "rationale": "The dominant fill is blue."
+    },
+    {
+      "claim": "The circle may represent a ball.",
+      "evidence_level": "inferred",
+      "evidence_region": {
+        "description": "Highlight on the circle",
+        "bbox": [
+          0.1475,
+          0.385,
+          0.1925,
+          0.475
+        ]
+      },
+      "rationale": "A highlight suggests curvature but cannot establish depth."
+    },
+    {
+      "claim": "There is a star.",
+      "evidence_level": "unsupported",
+      "evidence_region": {
+        "description": "Scene checked globally. Box marks the square on the right.",
+        "bbox": [
+          0.6,
+          0.3,
+          0.85,
+          0.8
+        ]
+      },
+      "rationale": "Only a circle and a square are present. Neither has star points.",
+      "action": "rewrite",
+      "suggested_revision": "There is a purple square on the right."
+    }
+  ],
+  "original_conditions": "Synthetic fixture, no original model or sampling settings."
+}
